@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For You ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box">
+    <h1>For My Love ❤️</h1>
+    <p>Press play and feel my love 🎶</p>
+
+    <audio id="music" controls>
+        <source src="song.mp3">
+    </audio>
+
+    <p id="msg"></p>
+</div>
+
+<script>
+    const music = document.getElementById("music");
+    const msg = document.getElementById("msg");
+
+    music.onplay = function() {
+        msg.innerHTML = "This song reminds me of you 💕 I’m always with you ❤️";
+    }
+</script>
+
+</body>
+</html>
